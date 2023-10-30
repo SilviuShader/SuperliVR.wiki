@@ -34,7 +34,13 @@ The project uses `URP`, which means that only `URP` materials are valid. If asse
 
 ## Input
 
+### Desktop
+
 In the case of Desktop mode, the input is handled by the new `Unity Input System`. This means that for each new movement type in the game, an action should be defined and also it's corresponding bindings. Since we'll only have on control scheme, the actions should be defined in the `Player Input Actions` file from the `Input` folder. This input is sent to scripts via `Invoke Unity Events`. This means that for each action defined, a `GameObject` should be specified and the method where we want to receive the input.
+
+### VR
+
+In the case of VR Mode, the input is defined using the `Steam Input` system. Actions and bindings are manually defined using the `SteamVR` UI. Right now they are directly used and referenced by the code, but we might add a wrapper on top of them.
 
 ## C# conventions
 
