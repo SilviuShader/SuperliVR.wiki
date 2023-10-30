@@ -1,3 +1,9 @@
+# Perequisites
+
+* Latest Unity 2022 LTS version
+* Steam VR must be installed
+* Git
+
 # Project structure
 
 ## Namespaces
